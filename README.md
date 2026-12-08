@@ -148,6 +148,10 @@ meaning that Reiter's criterion fails. It is the contrapositive of `MainClaim`. 
 - Free groups of infinite rank. Poirier–Salo also define periodic asymptotic dimension for countable groups, so their Conjecture 9.12 may be read as including these; this formalization covers finite rank only.
 - The second proof of the note, via box spaces (pdim(G) = asdim of the box space for residually finite G).
 
+## The paper
+
+The accompanying AI-generated note is in `paper/` (`pdim-free-group-infinite.pdf`, LaTeX source `pdim-free-group-infinite.tex`); it is the version posted as aiXiv:2612.02575 v1 (https://aixiv.online/abs/2612.02575).
+
 ## Use of generative AI
 
 The mathematics of the source note was produced by Claude (Anthropic) research agents. It was checked by AI
