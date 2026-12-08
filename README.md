@@ -2,6 +2,8 @@
 
 Author: Jessica Liu, CUNY Graduate Center. License: Apache 2.0.
 
+The accompanying note (AI-generated): aiXiv:2612.02575, https://aixiv.online/abs/2612.02575.
+
 This repository is a Lean 4 formalisation of the main result of the AI-generated note "Groups of finite periodic
 asymptotic dimension are amenable; in particular the free group has infinite periodic asymptotic dimension".
 The note answers a published open question: Conjecture 9.12 of L. Poirier and V. Salo, *Contractible subshifts*
