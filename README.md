@@ -150,7 +150,7 @@ meaning that Reiter's criterion fails. It is the contrapositive of `MainClaim`. 
 
 ## The paper
 
-The accompanying AI-generated note is in `paper/` (`pdim-free-group-infinite.pdf`, LaTeX source `pdim-free-group-infinite.tex`); it is the version posted as aiXiv:2612.02575 v1 (https://aixiv.online/abs/2612.02575).
+The accompanying AI-generated note is in `paper/` (`pdim-free-group-infinite.pdf`, LaTeX source `pdim-free-group-infinite.tex`); it is the version posted as aiXiv:2612.02575 v2 (https://aixiv.online/abs/2612.02575).
 
 ## Use of generative AI
 
